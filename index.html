@@ -1,9 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Google tag (gtag.js) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpiceStrong — Train strong. Eat smart.</title>
+  <meta name="description" content="Your workouts and nutrition, together. Explore personalized strength training, high-protein recipes, calorie tracking, Eat Out Smart, nutrition label scans and AI body insights with SpiceStrong.">
+  <link rel="canonical" href="https://spicestrong.app/">
+  <meta property="og:title" content="SpiceStrong — Train strong. Eat smart.">
+  <meta property="og:description" content="Workouts, high-protein meals and everyday nutrition tools. One app for the way you move and eat.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://spicestrong.app/">
+  <meta property="og:image" content="https://spicestrong.app/images/fitness/recipes.jpg">
+  <meta name="theme-color" content="#101110">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <link rel="stylesheet" href="fitness.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FL4KBXTZRS"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -18,603 +31,70 @@
       'currency': 'USD'
     });
   </script>
-  <title>SpiceStrong - Guided High-Protein Cooking</title>
-  <meta name="description" content="High-protein recipes, guided cooking, AI recipe creation, calorie tracking, meal prep, and smart grocery tools. Discover SpiceStrong for iPhone and iPad.">
-  <meta property="og:title" content="SpiceStrong - Guided High-Protein Cooking">
-  <meta property="og:description" content="Cook high-protein meals, create recipes around your per-serving targets, and track your day with food photos, voice notes, and Cal Tracker.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://spicestrong.app">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/png" href="images/icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-
-  <!-- NAVBAR -->
-  <nav class="navbar" id="navbar">
-    <div class="navbar-inner">
-      <a href="#" class="navbar-brand">
-        <img src="images/icon.png" alt="SpiceStrong" class="navbar-icon">
-        <span class="brand-text"><span class="brand-spice">Spice</span>Strong</span>
-      </a>
-      <div class="navbar-links" id="navLinks">
-        <a href="#features">Features</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#screenshots">App Preview</a>
-        <a href="#proteins">Proteins</a>
-        <a href="/partners">Become a Partner</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-      </div>
-      <a href="https://apps.apple.com/us/app/spicestrong/id6760333811" class="navbar-cta">Get the App</a>
-      <button class="navbar-toggle" id="navToggle" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#top" aria-label="SpiceStrong home"><img src="images/icon.png" alt="" width="44" height="44"><span><b>Spice</b>Strong</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#workouts">Workouts</a><a href="#nutrition">Nutrition</a><a href="#everyday">Smart tools</a><a href="#preview">See the app</a>
+      </nav>
+      <a class="button button-small" href="#download">Get SpiceStrong</a>
     </div>
-  </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR FITNESS. YOUR FOOD. YOUR WAY.</p>
+        <h1>Train strong.<br><span>Eat smart.</span><br>Stay in sync.</h1>
+        <p class="hero-description">Your workout plan and your next meal belong together. Bring strength training, high-protein cooking and everyday nutrition into one app.</p>
+        <div class="actions"><a class="button" href="#download">Find your stronger routine</a><a class="text-link" href="#preview">Watch SpiceStrong in action</a></div>
+        <p class="availability">Available on iPhone, iPad and Android. Premium subscriptions available.</p>
+      </div>
+      <div class="hero-art">
+        <img class="athlete" src="images/fitness/training.jpg" alt="Woman strength training with dumbbells" width="640" height="696" fetchpriority="high">
+        <div class="hero-art-caption"><span>BUILT AROUND YOU</span><strong>Move with purpose.<br>Fuel with confidence.</strong></div>
+        <div class="meal-inset"><img src="images/fitness/meal-prep.jpg" alt="Chicken and vegetable meal prep" width="240" height="180"><span>Fuel for your next session.</span></div>
+      </div>
+    </section>
+    <div class="feature-strip" aria-label="SpiceStrong features"><div class="wrap"><span>STRENGTH TRAINING</span><span>HIGH-PROTEIN RECIPES</span><span>CALORIE TRACKING</span><span>SMARTER FOOD CHOICES</span></div></div>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-bg">
-      <img src="images/splash-bg.png" alt="" class="hero-bg-img">
-    </div>
-    <div class="hero-glow"></div>
-    <div class="hero-content">
-      <div class="hero-text" data-animate="fade-up">
-        <div class="hero-badge">
-          <span class="badge-dot"></span>
-          HIGH PROTEIN &middot; GUIDED COOKING &middot; CAL TRACKER
-        </div>
-        <h1 class="hero-title">
-          Cook <span class="gradient-text">Strong</span>,<br>
-          Eat <span class="gradient-text">Smart</span>.
-        </h1>
-        <p class="hero-description">
-          Discover high-protein recipes, cook with step-by-step guidance, and keep your goals in view. Build recipes around your per-serving targets, log meals with photos or voice, and plan your next meal prep.
-        </p>
-        <div class="hero-stats">
-          <div class="stat">
-            <span class="stat-number">300+</span>
-            <span class="stat-label">Curated Recipes</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <span class="stat-number">AI</span>
-            <span class="stat-label">Recipes & Food Logs</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <span class="stat-number">S-F</span>
-            <span class="stat-label">Protein Tiers</span>
-          </div>
-        </div>
-        <div class="hero-buttons">
-          <a href="https://apps.apple.com/us/app/spicestrong/id6760333811" class="btn-primary" id="app-store-btn">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            App Store
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=com.spicestrong.app&pcampaignid=web_share" class="btn-secondary" id="play-store-btn">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.61 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/></svg>
-            Google Play
-          </a>
-        </div>
+    <section class="section wrap" id="workouts">
+      <div class="section-heading"><p class="eyebrow">MAKE YOUR NEXT SESSION COUNT</p><h2>A workout plan.<br><span>Not another spreadsheet.</span></h2><p>Build your own, create a plan around your schedule and equipment, or explore workout packages. Then follow your session, exercise by exercise.</p></div>
+      <div class="training-layout">
+        <div class="screen-pair"><figure><img src="images/fitness/workout-planner.jpg" alt="SpiceStrong workout planner and training schedule" width="600" height="1200" loading="lazy"><figcaption>Your schedule. Your training.</figcaption></figure><figure><img src="images/fitness/workout-packages.jpg" alt="Workout packages organized by training style and experience" width="600" height="1200" loading="lazy"><figcaption>Find a plan that fits.</figcaption></figure></div>
+        <div class="training-details"><article><span class="mini-label">PLAN</span><h3>Fit training into your life.</h3><p>Choose your training days, session length and available equipment. Explore strength sessions for home or the gym.</p></article><article><span class="mini-label">FOLLOW</span><h3>Know what comes next.</h3><p>Exercise demonstrations, warm-ups, working sets and cool-downs help keep the session organized.</p></article><article><span class="mini-label">MAKE IT YOURS</span><h3>Your sets. Your progress.</h3><p>Customize exercises and record reps, weights and notes. Keep your training history in the same place as your nutrition.</p></article><a class="text-link" href="#download">Build your routine with SpiceStrong</a></div>
       </div>
-      <div class="hero-visual" data-animate="fade-up" data-delay="200">
-        <div class="hero-phone-wrapper">
-          <div class="phone-glow"></div>
-          <div class="phone-frame">
-            <img src="images/store/iphone-01-discover.png" alt="SpiceStrong protein discovery screen" width="1290" height="2796" class="phone-screen" fetchpriority="high">
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="hero-scroll-indicator">
-      <span>Scroll to explore</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FEATURES -->
-  <section class="features" id="features">
-    <div class="container">
-      <div class="section-header" data-animate="fade-up">
-        <div class="section-label">FEATURES</div>
-        <h2 class="section-title">Everything You Need<br>to <span class="gradient-text">Cook Strong</span></h2>
-        <p class="section-subtitle">From protein selection to step-by-step cooking, SpiceStrong guides you through every meal.</p>
-      </div>
-      <div class="features-grid">
-        <div class="feature-card" data-animate="fade-up" data-delay="0">
-          <div class="feature-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><path d="M12 2a5 5 0 0 1 5 5c0 2-1.5 3.5-3 4.5V13a2 2 0 0 1-4 0v-1.5C8.5 10.5 7 9 7 7a5 5 0 0 1 5-5z"/><path d="M10 20h4"/><path d="M12 17v3"/><circle cx="12" cy="7" r="1"/></svg>
-          </div>
-          <h3>AI SpiceBuilder</h3>
-          <p>Set preferred calories, protein, carbs, and fat per serving, then build a practical recipe with AI. Import a recipe from a photo — cookbook pages, screenshots, handwritten notes in any language — with guided import tutorials.</p>
-        </div>
-        <div class="feature-card" data-animate="fade-up" data-delay="100">
-          <div class="feature-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><path d="M23 6l-9.5 9.5-5-5L1 18"/><path d="M17 6h6v6"/></svg>
-          </div>
-          <h3>Nutrition Scanner</h3>
-          <p>Scan any nutrition label or barcode. Get instant Protein Quality Tier ratings (S to F), clean ingredient flags, and a health score — powered by AI.</p>
-        </div>
-        <div class="feature-card" data-animate="fade-up" data-delay="200">
-          <div class="feature-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-          </div>
-          <h3>Cal Tracker & Meal Prep</h3>
-          <p>Track calories and macros, estimate meal nutrition from food photos, or log what you ate with a voice note. Generate weekly plans around your goals, including a meal-prep-only option.</p>
-        </div>
-        <div class="feature-card" data-animate="fade-up" data-delay="300">
-          <div class="feature-icon-wrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
-          </div>
-          <h3>Pantry & Shopping</h3>
-          <p>Manage your pantry with receipt scanning, smart shopping lists, and Nutrition IQ reports. Tap any ingredient to learn its protein tier, nutrition facts, and storage tips.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    <section class="nutrition-section" id="nutrition"><div class="wrap section">
+      <div class="nutrition-head"><div><p class="eyebrow">FUEL THE WORK YOU PUT IN</p><h2>Good training needs<br><span>good food.</span></h2></div><p>Skip the guesswork about what to cook next. Find high-protein inspiration, follow the steps, and keep your daily targets in view.</p></div>
+      <div class="food-feature"><img src="images/fitness/recipes.jpg" alt="High-protein paneer and chicken recipe bowls" width="1600" height="847" loading="lazy"><div class="food-copy"><span class="mini-label">RECIPES + GUIDED COOKING</span><h3>Meals you’ll actually<br>look forward to.</h3><p>Vegetarian and non-vegetarian recipes, clear ingredients and step-by-step cooking guidance. Make room for variety without making cooking complicated.</p><a class="text-link" href="#download">Explore high-protein cooking</a></div></div>
+      <div class="nutrition-grid"><article><span class="mini-label">AI SPICEBUILDER</span><h3>Start with your targets.</h3><p>Choose calorie and protein targets per serving, then create a recipe with AI. Review the ingredients and adjust it to suit your preferences.</p></article><article><span class="mini-label">MEAL PLANNING + PREP</span><h3>Make the week easier.</h3><p>Plan meals around your goals, explore batch-friendly recipes and bring your ingredients together with grocery and pantry tools.</p></article><article class="tracker-card"><img src="images/fitness/cal-tracker.jpg" alt="SpiceStrong calorie and protein tracking screen" width="500" height="1000" loading="lazy"><div><span class="mini-label">CAL TRACKER</span><h3>See your day clearly.</h3><p>Log meals with photos, voice or manual entry. Follow calories, protein and macros alongside your fitness routine.</p></div></article></div>
+    </div></section>
 
-  <!-- WHAT'S INSIDE -->
-  <section class="whats-inside" id="whats-inside">
-    <div class="container">
-      <div class="section-header" data-animate="fade-up">
-        <div class="section-label">WHAT'S INSIDE</div>
-        <h2 class="section-title">Packed with <span class="gradient-text">Everything</span><br>You Need</h2>
-        <p class="section-subtitle">Discover the latest tools for cooking, tracking, planning, and shopping.</p>
+    <section class="section wrap" id="everyday">
+      <div class="section-heading"><p class="eyebrow">FOR THE REST OF YOUR DAY, TOO</p><h2>Your goals don’t stop<br><span>at the gym door.</span></h2><p>Keep useful nutrition tools close, whether you’re reading a label, choosing a restaurant meal or checking your progress.</p></div>
+      <div class="tools-grid">
+        <article class="tool"><img src="images/fitness/eat-out.jpg" alt="Restaurant salmon meal with vegetables" width="900" height="675" loading="lazy"><div><span class="mini-label">EAT OUT SMART</span><h3>Go out. Keep your goals.</h3><p>Explore nearby restaurants and meal ideas with estimated nutrition to help you decide what to order. Check local menus and ingredients before ordering.</p></div></article>
+        <article class="tool"><img src="images/fitness/label-scan.jpg" alt="SpiceStrong nutrition label analysis feature illustration" width="900" height="675" loading="lazy"><div><span class="mini-label">NUTRITION LABEL SCAN</span><h3>Read beyond the packaging.</h3><p>Scan nutrition labels or barcodes to explore protein density and ingredient information. Compare food choices with your own preferences in mind.</p></div></article>
+        <article class="tool"><img class="body-art" src="images/fitness/body-scan.jpg" alt="Illustration of an AI-assisted body scan" width="1254" height="1254" loading="lazy"><div><span class="mini-label">AI BODY SCAN</span><h3>Another view of progress.</h3><p>Explore AI-assisted body composition estimates and follow your progress over time. Estimates are for general wellness, not medical measurements or diagnosis.</p></div></article>
       </div>
-      <div class="inside-grid" data-animate="fade-up">
-        <div class="inside-card">
-          <span class="inside-icon">🍗</span>
-          <div class="inside-text">
-            <h3>300+ High-Protein Recipes</h3>
-            <p>Curated recipes across 14 proteins and global cuisines — Indian, Thai, Mexican, Japanese, Mediterranean, and more.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon">📸</span>
-          <div class="inside-text">
-            <h3>Nutrition Label & Barcode Scanner</h3>
-            <p>Scan any product label or barcode for instant nutrition data, protein tier rating (S to F), and clean ingredient analysis.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon">📅</span>
-          <div class="inside-text">
-            <h3>Meal Planning & Meal Prep</h3>
-            <p>Generate weekly meal plans around calorie and protein targets, choose meal prep only, and review daily macro totals in your calendar.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon">🤖</span>
-          <div class="inside-text">
-            <h3>AI SpiceBuilder</h3>
-            <p>Set preferred macro ranges per serving or import recipes from cookbook photos, screenshots, and handwritten notes in other languages.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon">🛒</span>
-          <div class="inside-text">
-            <h3>Smart Pantry & Shopping</h3>
-            <p>Scan grocery receipts, manage your pantry, and get Nutrition IQ health reports on your shopping list.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon">🌿</span>
-          <div class="inside-text">
-            <h3>Clean Ingredient Scanner</h3>
-            <p>Flags seed oils, artificial sweeteners, preservatives, and artificial colors. Know exactly what's in your food.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon">🏆</span>
-          <div class="inside-text">
-            <h3>Protein Quality Tiers</h3>
-            <p>Every protein rated S to F based on sports nutrition research — chicken breast (S-Tier) to peanut butter (D-Tier).</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon">🧠</span>
-          <div class="inside-text">
-            <h3>Ingredient Education</h3>
-            <p>Tap any ingredient to learn its nutrition, protein tier, health benefits, storage tips, and fun facts.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon" aria-hidden="true">&#128247;</span>
-          <div class="inside-text">
-            <h3>Food Photos & Voice Logging</h3>
-            <p>Add meal photos for estimated nutrition or describe a meal by voice. Review and adjust your macros in Cal Tracker.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon" aria-hidden="true">&#128205;</span>
-          <div class="inside-text">
-            <h3>Nearby Restaurant Choices</h3>
-            <p>Find nearby restaurants by distance and explore their top food choices to help plan your next meal out.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon" aria-hidden="true">&#127919;</span>
-          <div class="inside-text">
-            <h3>Personal Fitness Targets</h3>
-            <p>Keep calorie and macro goals in view alongside your meals and daily tracking.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon" aria-hidden="true">&#10084;</span>
-          <div class="inside-text">
-            <h3>Optional Apple Health Connection</h3>
-            <p>Choose whether to allow read-only access to Active Energy from Apple Health. Access is optional and explained before you connect.</p>
-          </div>
-        </div>
-        <div class="inside-card">
-          <span class="inside-icon" aria-hidden="true">&#128100;</span>
-          <div class="inside-text">
-            <h3>AI Body Scan</h3>
-            <p>Use front and side photos to estimate body fat and body type, with consent and processing details explained before scanning.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <p class="note">Food photos, AI-generated recipes, restaurant nutrition and body-scan results provide estimates. Actual values vary. Always review ingredients, allergens and exercise suitability.</p>
+    </section>
 
-  <!-- HOW IT WORKS -->
-  <section class="how-it-works" id="how-it-works">
-    <div class="container">
-      <div class="section-header" data-animate="fade-up">
-        <div class="section-label">HOW IT WORKS</div>
-        <h2 class="section-title">Three Steps to<br><span class="gradient-text">Stronger Meals</span></h2>
-        <p class="section-subtitle">Getting started with SpiceStrong takes less than a minute.</p>
-      </div>
-      <div class="steps-grid">
-        <div class="step-card" data-animate="fade-up" data-delay="0">
-          <div class="step-number">01</div>
-          <div class="step-line"></div>
-          <h3>Pick Your Protein</h3>
-          <p>Choose from a wide range of protein sources — chicken, lamb, fish, paneer, tofu, eggs, and more. See protein content per 100g at a glance.</p>
-        </div>
-        <div class="step-card" data-animate="fade-up" data-delay="150">
-          <div class="step-number">02</div>
-          <div class="step-line"></div>
-          <h3>Set Your Preferences</h3>
-          <p>Choose dietary filters, cuisine style, and spice level — or describe what you want and let our AI recipe builder handle the rest.</p>
-        </div>
-        <div class="step-card" data-animate="fade-up" data-delay="300">
-          <div class="step-number">03</div>
-          <div class="step-line"></div>
-          <h3>Cook with Confidence</h3>
-          <p>Follow step-by-step instructions with ingredient checklists, built-in timers, and voice narration to guide you through every dish.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    <section class="preview-section" id="preview"><div class="wrap section preview-layout">
+      <div><p class="eyebrow">LESS APP-SWITCHING. MORE DOING.</p><h2>One place for<br><span>your stronger day.</span></h2><p>See how recipes, tracking and workouts come together in SpiceStrong.</p><div class="preview-tags"><span>Cook</span><span>Track</span><span>Train</span><span>Repeat</span></div><p class="note">Feature availability may vary by platform and app version. The video shows an example app experience.</p></div>
+      <figure class="video-frame"><video controls playsinline preload="none" poster="images/fitness/cal-tracker.jpg" aria-label="SpiceStrong app walkthrough"><source src="media/spicestrong-promo.mp4" type="video/mp4"><p>Your browser does not support video playback. <a href="media/spicestrong-promo.mp4">Download the SpiceStrong promo</a>.</p></video><figcaption>See the routine, from food to fitness.</figcaption></figure>
+    </div></section>
 
-  <!-- SCREENSHOTS -->
-  <section class="screenshots" id="screenshots">
-    <div class="container">
-      <div class="section-header" data-animate="fade-up">
-        <div class="section-label">APP PREVIEW</div>
-        <h2 class="section-title">See It <span class="gradient-text">in Action</span></h2>
-        <p class="section-subtitle">Explore the latest iPhone screens from our App Store release. Swipe through discovery, cooking, tracking, and grocery tools.</p>
-      </div>
-    </div>
-    <div class="screenshots-carousel" data-animate="fade-up">
-      <div class="screenshot-track">
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-01-discover.png" alt="SpiceStrong Discover Your Protein" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">Discover Your Protein</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-02-recipes.png" alt="SpiceStrong Browse Recipes" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">Browse Recipes</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-03-recipe-details.png" alt="SpiceStrong Recipe &amp; Nutrition" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">Recipe &amp; Nutrition</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-04-guided-cooking.png" alt="SpiceStrong Guided Cooking" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">Guided Cooking</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-05-ingredients.png" alt="SpiceStrong Ingredient Checklist" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">Ingredient Checklist</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-06-meal-tracker.png" alt="SpiceStrong Cal Tracker" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">Cal Tracker</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-07-spicebuilder.png" alt="SpiceStrong AI SpiceBuilder" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">AI SpiceBuilder</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-08-fitness-targets.png" alt="SpiceStrong Fitness Targets" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">Fitness Targets</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-09-pantry.png" alt="SpiceStrong Smart Pantry" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">Smart Pantry</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame-sm">
-            <img src="images/store/iphone-10-groceries.png" alt="SpiceStrong Grocery List" class="phone-screen" width="1290" height="2796" loading="lazy" decoding="async">
-          </div>
-          <p class="screenshot-label">Grocery List</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    <section class="section wrap start-section" id="download"><p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h2>Build a routine<br><span>worth coming back to.</span></h2><p>Get SpiceStrong and explore a more connected way to train and eat.</p><div class="actions store-actions"><a class="button store-link" data-store="ios" href="https://apps.apple.com/us/app/spicestrong/id6760333811">Download on the App Store</a><a class="button button-outline store-link" data-store="android" href="https://play.google.com/store/apps/details?id=com.spicestrong.app">Get it on Google Play</a></div><p class="note">Monthly and annual Premium plans are offered in the app. Eligible annual subscriptions include a 7-day free trial, then renew at the store-displayed price unless canceled. Cancel before the trial ends to avoid a charge. Eligibility, prices and availability are confirmed by your store.</p></section>
 
-  <!-- PROTEINS -->
-  <section class="proteins" id="proteins">
-    <div class="container">
-      <div class="section-header" data-animate="fade-up">
-        <div class="section-label">PROTEIN OPTIONS</div>
-        <h2 class="section-title">Your Protein,<br><span class="gradient-text">Your Choice</span></h2>
-        <p class="section-subtitle">We support a wide variety of protein sources for every diet — non-veg, vegetarian, and vegan.</p>
-      </div>
-      <div class="protein-grid" data-animate="fade-up">
-        <!-- NON-VEG -->
-        <div class="protein-card" data-type="nonveg">
-          <div class="protein-img-wrap"><img src="images/proteins/chicken.jpg" alt="Chicken" class="protein-img"></div>
-          <span class="protein-name">Chicken</span>
-          <span class="protein-info">31g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill" style="width: 39%"></div></div>
-        </div>
-        <div class="protein-card" data-type="nonveg">
-          <div class="protein-img-wrap"><img src="images/proteins/fish.jpg" alt="Fish" class="protein-img"></div>
-          <span class="protein-name">Fish</span>
-          <span class="protein-info">22g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill" style="width: 28%"></div></div>
-        </div>
-        <div class="protein-card" data-type="nonveg">
-          <div class="protein-img-wrap"><img src="images/proteins/lamb.jpg" alt="Lamb" class="protein-img"></div>
-          <span class="protein-name">Lamb</span>
-          <span class="protein-info">26g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill" style="width: 33%"></div></div>
-        </div>
-        <div class="protein-card" data-type="nonveg">
-          <div class="protein-img-wrap"><img src="images/proteins/goat.jpg" alt="Goat" class="protein-img"></div>
-          <span class="protein-name">Goat</span>
-          <span class="protein-info">27g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill" style="width: 34%"></div></div>
-        </div>
-        <div class="protein-card" data-type="nonveg">
-          <div class="protein-img-wrap"><img src="images/proteins/pork.jpg" alt="Pork" class="protein-img"></div>
-          <span class="protein-name">Pork</span>
-          <span class="protein-info">27g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill" style="width: 34%"></div></div>
-        </div>
-        <div class="protein-card" data-type="nonveg">
-          <div class="protein-img-wrap"><img src="images/proteins/beef.jpg" alt="Beef" class="protein-img"></div>
-          <span class="protein-name">Beef</span>
-          <span class="protein-info">26g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill" style="width: 33%"></div></div>
-        </div>
-        <div class="protein-card" data-type="nonveg">
-          <div class="protein-img-wrap"><img src="images/proteins/prawns.jpg" alt="Prawns" class="protein-img"></div>
-          <span class="protein-name">Prawns</span>
-          <span class="protein-info">24g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill" style="width: 30%"></div></div>
-        </div>
-        <div class="protein-card" data-type="nonveg">
-          <div class="protein-img-wrap"><img src="images/proteins/eggs.jpg" alt="Eggs" class="protein-img"></div>
-          <span class="protein-name">Eggs</span>
-          <span class="protein-info">13g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill" style="width: 16%"></div></div>
-        </div>
-        <!-- VEG -->
-        <div class="protein-card" data-type="veg">
-          <div class="protein-img-wrap"><img src="images/proteins/paneer.png" alt="Paneer" class="protein-img"></div>
-          <span class="protein-name">Paneer</span>
-          <span class="protein-info">18g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill veg" style="width: 23%"></div></div>
-        </div>
-        <div class="protein-card" data-type="veg">
-          <div class="protein-img-wrap"><img src="images/proteins/tofu.jpg" alt="Tofu" class="protein-img"></div>
-          <span class="protein-name">Tofu</span>
-          <span class="protein-info">17g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill veg" style="width: 21%"></div></div>
-        </div>
-        <div class="protein-card" data-type="veg">
-          <div class="protein-img-wrap"><img src="images/proteins/soy.jpg" alt="Soy" class="protein-img"></div>
-          <span class="protein-name">Soy</span>
-          <span class="protein-info">36g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill veg" style="width: 45%"></div></div>
-        </div>
-        <div class="protein-card" data-type="veg">
-          <div class="protein-img-wrap"><img src="images/proteins/beans.jpg" alt="Beans & Lentils" class="protein-img"></div>
-          <span class="protein-name">Beans & Lentils</span>
-          <span class="protein-info">22g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill veg" style="width: 28%"></div></div>
-        </div>
-        <div class="protein-card" data-type="veg">
-          <div class="protein-img-wrap"><img src="images/proteins/dairy.jpg" alt="Dairy" class="protein-img"></div>
-          <span class="protein-name">Dairy</span>
-          <span class="protein-info">3g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill veg" style="width: 4%"></div></div>
-        </div>
-        <div class="protein-card" data-type="veg">
-          <div class="protein-img-wrap"><img src="images/proteins/protein-powder.jpg" alt="Protein Powder" class="protein-img"></div>
-          <span class="protein-name">Protein Powder</span>
-          <span class="protein-info">80g protein / 100g</span>
-          <div class="protein-bar"><div class="protein-fill veg" style="width: 100%"></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIAL / SOCIAL PROOF -->
-  <section class="social-proof" id="community">
-    <div class="container">
-      <div class="proof-content" data-animate="fade-up">
-        <div class="proof-quote">
-          <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor" width="40" height="40"><path d="M6 17h3l2-4V7H5v6h3l-2 4zm8 0h3l2-4V7h-6v6h3l-2 4z"/></svg>
-          <blockquote>
-            SpiceStrong makes it easy to hit my protein goals without getting bored of the same meals. The AI recipe builder is a game-changer for discovering new dishes every week.
-          </blockquote>
-          <div class="proof-author">
-            <div class="author-info">
-              <span class="author-name">Built for fitness enthusiasts who love flavourful food</span>
-            </div>
-          </div>
-        </div>
-        <div class="proof-highlights">
-          <div class="highlight">
-            <span class="highlight-number">300+</span>
-            <span class="highlight-label">Curated recipes</span>
-          </div>
-          <div class="highlight">
-            <span class="highlight-number">14</span>
-            <span class="highlight-label">Protein categories</span>
-          </div>
-          <div class="highlight">
-            <span class="highlight-number">S-F</span>
-            <span class="highlight-label">Protein quality tiers</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA / DOWNLOAD -->
-  <section class="cta" id="download">
-    <div class="container">
-      <div class="cta-content" data-animate="fade-up">
-        <div class="cta-glow"></div>
-        <img src="images/icon.png" alt="SpiceStrong" class="cta-icon">
-        <h2>Start Cooking<br><span class="gradient-text">Stronger</span> Today</h2>
-        <p>High-protein recipes, guided cooking, AI SpiceBuilder, Cal Tracker, and meal prep &mdash; bring your cooking and nutrition goals together. Free to start.</p>
-        <div class="cta-buttons">
-          <a href="https://apps.apple.com/us/app/spicestrong/id6760333811" class="btn-primary btn-lg">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            Download for iOS
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=com.spicestrong.app&pcampaignid=web_share" class="btn-secondary btn-lg">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.61 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/></svg>
-            Download for Android
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand-col">
-          <div class="footer-brand">
-            <img src="images/icon.png" alt="" class="footer-icon">
-            <span><span class="brand-spice">Spice</span>Strong</span>
-          </div>
-          <p class="footer-desc">AI-powered high-protein cooking, right in your pocket.</p>
-        </div>
-        <div class="footer-links-col">
-          <h4>Product</h4>
-          <a href="#features">Features</a>
-          <a href="#how-it-works">How It Works</a>
-          <a href="#screenshots">App Preview</a>
-          <a href="#proteins">Proteins</a>
-        </div>
-        <div class="footer-links-col">
-          <h4>Legal</h4>
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms of Service</a>
-          <a href="support.html">Support</a>
-        </div>
-        <div class="footer-links-col">
-          <h4>Download</h4>
-          <a href="https://apps.apple.com/us/app/spicestrong/id6760333811">App Store</a>
-          <a href="https://play.google.com/store/apps/details?id=com.spicestrong.app&pcampaignid=web_share">Google Play</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 SpiceStrong. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    // Mobile nav toggle
-    const toggle = document.getElementById('navToggle');
-    const navLinks = document.getElementById('navLinks');
-    if (toggle) {
-      toggle.addEventListener('click', () => {
-        navLinks.classList.toggle('open');
-        toggle.classList.toggle('active');
-      });
-      // Close nav when clicking a link
-      navLinks.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-          navLinks.classList.remove('open');
-          toggle.classList.remove('active');
-        });
-      });
-    }
-
-    // Navbar scroll effect
-    const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
-    });
-
-    // Scroll animations with Intersection Observer
-    const animateElements = document.querySelectorAll('[data-animate]');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const delay = entry.target.dataset.delay || 0;
-          setTimeout(() => {
-            entry.target.classList.add('animated');
-          }, parseInt(delay));
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-    animateElements.forEach(el => observer.observe(el));
-
-    // Smooth scroll for anchor links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        const href = this.getAttribute('href');
-        if (href && href.length > 1) {
-          e.preventDefault();
-          const target = document.querySelector(href);
-          if (target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
-        }
-      });
-    });
-  </script>
-
+    <section class="wrap faq-section" aria-labelledby="faq-title"><h2 id="faq-title">A few good questions.</h2><details><summary>Is SpiceStrong just a recipe app?</summary><p>No. SpiceStrong brings workout planning, exercise guidance, high-protein recipes, calorie tracking and everyday nutrition tools into one app.</p></details><details><summary>Can I use it at home or in the gym?</summary><p>You can build a plan around your available equipment, create custom workouts or choose from workout packages. Review each exercise and adjust it to your experience.</p></details><details><summary>Does it include vegetarian recipes?</summary><p>Yes. Explore vegetarian and non-vegetarian protein options and set dietary preferences when planning your meals.</p></details><details><summary>How does the trial work?</summary><p>The annual plan can include seven days free for eligible subscribers. The store shows your eligibility, renewal price and billing terms before you confirm. Monthly plans have no standard free trial. Uninstalling the app does not cancel a subscription.</p></details></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-top"><a class="brand" href="#top"><img src="images/icon.png" alt="" width="44" height="44"><span><b>Spice</b>Strong</span></a><p>Train strong. Eat smart. Your way.</p><nav aria-label="Footer navigation"><a href="/partners">Become a Partner</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div><div class="wrap footer-bottom"><span>© 2026 SpiceStrong</span><span>Fitness and nutrition. Together.</span></div></footer>
+  <script src="fitness.js" defer></script>
 </body>
 </html>

@@ -124,5 +124,5 @@ for (const edition of editions) {
   requestAnimationFrame(frame);
 }
 // Insert before the existing feature tour while preserving all other sections.
-const tour = document.getElementById('features');
+const tour = document.getElementById('download');
 if (tour) tour.before(section); else document.querySelector('footer').before(section);

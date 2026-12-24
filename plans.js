@@ -11,7 +11,7 @@ const editions = [
       ['Train your way', 'Guided workout sessions', 'Warm-ups, strength exercises, cool-downs, sets, reps and rest timers.'],
       ['Train your way', 'Apple Watch workouts', 'Use the Watch as a phone controller, or run a prepared workout independently. Apple Watch requires iPhone.'],
       ['Train your way', 'Create workouts on your Watch', 'Choose duration, setup and one or more focus areas from saved workout choices. Sync results back through your phone.'],
-      ['Train your way', 'Video demos right on your Watch', 'Play bundled exercise demonstration videos during independent sessions. Initial iPhone setup and syncing of workout choices are required.'],
+      ['Train your way', 'Full-motion video demos on your Watch', 'Follow bundled exercise video demos during independent sessions. Initial iPhone setup and syncing of workout choices are required.'],
       ['Cook + track', 'Recipes + guided cooking', 'Ingredient checklists, serving options and step-by-step instructions with cooking timers.'],
       ['Cook + track', 'Your offline recipe collection', 'Download the shared recipe library and its available images once, then cook offline.'],
       ['Cook + track', 'Manual Cal Tracker', 'Save food entries, portions, calories and macros without AI logging.'],

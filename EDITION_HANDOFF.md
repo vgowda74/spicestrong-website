@@ -8,12 +8,14 @@ Local shows native disabled App Store / Google Play buttons, labelled Coming soo
 never substitute regular-app links for Local.
 
 Changed index.html (Plans navigation and deferred plans.js), plans.js (content,
-accessible scroll regions, opt-in pausable motion), styles.css (responsive cards,
+accessible scroll regions, opt-in pausable motion), plans.css (responsive cards,
 Local yellow identity), terms.html (matching edition pricing). Existing image
 addition is unrelated and untouched. Before checkpoint e35371d.
 
-Source readback only, no browser, screenshots, runtime or build. Not published,
-committed as release, or pushed. Review desktop/mobile layout, keyboard scrolling,
+Merged latest origin/main homepage/workout showcase before publication; preserved
+remote fitness.css, fitness.js, images, media and privacy changes. Prepared source
+readback only, no browser, screenshots, runtime or build. Publishing through the
+existing website main branch for the user's live review. Review desktop/mobile layout, keyboard scrolling,
 reduced motion, pointer/touch pause, all features and store destinations before
 publication. Local downloads and refresh require internet; installed everyday
 features are offline-first. Account cloud backup describes supported synced

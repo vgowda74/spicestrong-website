@@ -21,11 +21,11 @@
 .edition-scroll-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 20px; background: #FFFFFF05; border-block: 1px solid #FFFFFF12; color: #D5CCC3; font-size: 11px; }
 .edition-motion { color: var(--edition-accent); border: 1px solid #FFFFFF30; border-radius: 20px; padding: 7px 10px; background: transparent; cursor: pointer; font: inherit; min-height: 34px; }
 .edition-feature-scroll { height: 380px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--edition-accent) #FFFFFF0A; padding: 5px 22px 24px; }
-.edition-feature-list { list-style: none; }
+.edition-feature-list { list-style: none; padding: 0; margin: 0; }
 .edition-feature-group { color: var(--edition-accent); font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; padding: 23px 0 12px; }
 .edition-feature-row { display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px solid #FFFFFF0C; }
 .edition-feature-icon { flex: 0 0 31px; height: 33px; border: 1px solid #FFFFFF16; border-radius: 10px; display: grid; place-items: center; color: var(--edition-accent); background: var(--edition-tint); font-weight: 800; }
-.edition-feature-row h4 { color: #F5EDE5; font-size: 14px; font-weight: 700; line-height: 1.4; }
+.edition-feature-row h4 { color: #F5EDE5; font-size: 14px; font-weight: 700; line-height: 1.4; margin: 0; }
 .edition-feature-row p { color: #BDB4AC; font-size: 12px; line-height: 1.7; margin-top: 5px; }
 .edition-card-footer { padding: 20px; border-top: 1px solid #FFFFFF14; display: grid; gap: 9px; margin-top: auto; }
 .edition-store-status { color: #C9BFB6; font-size: 11px; text-align: center; margin-bottom: 4px; }

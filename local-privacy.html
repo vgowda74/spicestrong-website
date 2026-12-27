@@ -26,7 +26,7 @@
     <section class="summary" aria-labelledby="summary-heading">
       <h2 id="summary-heading">The Local edition</h2>
       <p>SpiceStrong provides SpiceStrong Local: recipes, guided cooking, workouts, manual food tracking and progress records without a SpiceStrong account or subscription. This policy covers the Local iPhone app and its companion Apple Watch app. Contact us through <a href="local-support.html#contact">Local support</a> about this policy.</p>
-      <p>Local has no SpiceStrong cloud backup of your personal records. Optional online features need an internet connection: hosted library updates, food database search when available, YouTube references and support. Apple purchases and code redemption also use the App Store.</p>
+      <p>Local has no SpiceStrong cloud backup of your personal records. Included recipes and workouts work offline. Internet connections are used for YouTube thumbnails and video links, Apple purchases, restoration and code redemption, user-requested App Store update checks, and support. Food database search and hosted library requests, where available, are described below.</p>
     </section>
 
     <nav class="contents" aria-label="Privacy policy contents">
@@ -64,22 +64,25 @@
     </section>
 
     <section id="library" aria-labelledby="library-heading">
-      <h2 id="library-heading">4. Hosted library checks and downloads</h2>
-      <p>Local connects to a public content library using Supabase-hosted services. A small update check can run when the app opens or returns to the foreground. Content downloads begin when you request them; a previously requested download can resume later, including through the operating system's background transfer service. Bundled exercise demos do not need a library download to play.</p>
-      <p>Library requests contain public library names, revision or checkpoint values and requested content paths. They do not include your Local profile, manual food logs, workout results, Apple Health records or personal photos.</p>
-      <p>The hosting infrastructure receives connection information such as an IP address, request time and requested path. Operational request and error logs support content delivery, troubleshooting and security. This is separate from your on-device personal records. Supabase describes its handling of services and customer data in its <a href="https://supabase.com/privacy">Privacy Policy</a> and <a href="https://supabase.com/legal/dpa">Data Processing Addendum</a>; its <a href="https://supabase.com/docs/guides/observability/logs">log documentation</a> explains that available retention varies by service configuration.</p>
+      <h2 id="library-heading">4. Included content and updates</h2>
+      <p>Included recipes, workouts and bundled media ship with the current Local app. A separate library download is not required to use this included content offline. Updates to the included content arrive through app updates.</p>
+      <p>When you choose App Updates, Local checks Apple's public App Store listing for a newer version. The lookup identifies the app and store country; it does not include your Local profile, food diary, workout records, Apple Health data or personal photos. Apple receives ordinary connection information and handles App Store downloads and updates under its <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>.</p>
+      <p>Earlier Local test versions support a public content library using Supabase-hosted services. In those versions, a small update check can run when the app opens or returns to the foreground. Content downloads begin when requested; a previously requested download can resume later, including through the operating system's background transfer service.</p>
+      <p>Those hosted library requests contain public library names, revision or checkpoint values and requested content paths. They do not include your Local profile, manual food logs, workout results, Apple Health records or personal photos.</p>
+      <p>The library hosting infrastructure receives connection information such as an IP address, request time and requested path. Operational request and error logs support content delivery, troubleshooting and security. This is separate from your on-device personal records. Supabase describes its handling of services and customer data in its <a href="https://supabase.com/privacy">Privacy Policy</a> and <a href="https://supabase.com/legal/dpa">Data Processing Addendum</a>; its <a href="https://supabase.com/docs/guides/observability/logs">log documentation</a> explains that available retention varies by service configuration.</p>
     </section>
 
     <section id="external" aria-labelledby="external-heading">
       <h2 id="external-heading">5. Purchases, food search and external services</h2>
       <h3>Apple lifetime purchases and offer codes</h3>
-      <p>In builds that offer lifetime access as an in-app purchase, Apple handles payment, purchase restoration and offer-code redemption using your App Store account. Local reads Apple's verified purchase status on your device and can send that unlock status to your paired Watch. This does not create a SpiceStrong login or a recurring subscription. SpiceStrong does not receive your payment-card details or Apple account password through this flow.</p>
+      <p>Apple handles Local lifetime-access payments, purchase restoration and offer-code redemption using your App Store account. Local reads Apple's verified purchase status on your device and can send that unlock status to your paired Watch. This does not create a SpiceStrong login or a recurring subscription. SpiceStrong does not receive your payment-card details or Apple account password through this flow.</p>
       <h3>Optional food database search (Edamam)</h3>
+      <p>Online food database search is disabled in the current Local release. Manual food entries and searches of already saved foods stay on your device and do not send search terms to Edamam.</p>
       <p>When online food search is available in your installed build and you choose to use it, the food-search words you enter are sent over the internet to perform the lookup. Edamam and the service carrying out the search can receive the query and technical request information. Your full saved food diary, workout log, Apple Health records and personal photos are not part of these search requests. Review the <a href="https://www.edamam.com/privacy/">Edamam Privacy Policy</a> for its handling of information and privacy choices.</p>
       <p>Saved food logs remain on your device. Online food search is optional and can be unavailable in some app versions. Manual food logging and already saved local foods do not need an Edamam request.</p>
       <h3>YouTube and other references</h3>
-      <p>In Local build 29 and later, optional YouTube references use existing icons instead of downloading YouTube thumbnails. Choosing a video opens the external YouTube app or your browser; these builds do not load YouTube pages in an in-app video viewer. Your bundled exercise demos remain available inside Local without a YouTube connection.</p>
-      <p>Earlier test builds can request YouTube thumbnail images when workout browsing or video-reference screens appear, before you press Play, and can open YouTube pages inside the app. The information below also applies to those earlier test-build requests.</p>
+      <p>Local can automatically load YouTube-hosted thumbnail images while workout and video-reference screens are visible, before you press Play. This includes video cards and category artwork. These image requests contact Google's image servers and can include your IP address, request time and requested image path. Loading these images requires an internet connection.</p>
+      <p>Choosing a video opens the external YouTube app or your browser. The current Local app does not load YouTube pages in an in-app video viewer. Bundled exercise demos remain available inside Local without a YouTube connection. Earlier test versions may use an in-app viewer, so the external-service information below also applies to those requests.</p>
       <p>Google can receive request and device or browser information, including IP address and information about viewed content. Its pages can use cookies or similar identifiers and show advertising. Google controls those services, sign-in options, retention and privacy choices. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. These requests do not send your Local workout log, Apple Health records or personal photos to YouTube.</p>
       <p>Links to other services, such as Apple Music or Spotify, open the selected app or website. Information you provide there follows that service's own terms and privacy practices. External media and online links require an internet connection.</p>
     </section>
@@ -121,3 +124,4 @@
   </footer>
 </body>
 </html>
+

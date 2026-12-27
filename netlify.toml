@@ -1,0 +1,9 @@
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/local-food-search"
+  to = "/.netlify/functions/local-food-search"
+  status = 200
+  force = true

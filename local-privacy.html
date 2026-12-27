@@ -20,7 +20,7 @@
   <main id="main">
     <p class="eyebrow">SpiceStrong Local · iPhone &amp; Apple Watch</p>
     <h1>Privacy Policy</h1>
-    <p>Last updated: December 26, 2026</p>
+    <p>Last updated: December 27, 2026</p>
     <p class="lead">Personal records stay on your devices. Online content and support requests have separate data flows, described below.</p>
 
     <section class="summary" aria-labelledby="summary-heading">
@@ -77,9 +77,9 @@
       <h3>Apple lifetime purchases and offer codes</h3>
       <p>Apple handles Local lifetime-access payments, purchase restoration and offer-code redemption using your App Store account. Local reads Apple's verified purchase status on your device and can send that unlock status to your paired Watch. This does not create a SpiceStrong login or a recurring subscription. SpiceStrong does not receive your payment-card details or Apple account password through this flow.</p>
       <h3>Optional food database search (Edamam)</h3>
-      <p>Online food database search is disabled in the current Local release. Manual food entries and searches of already saved foods stay on your device and do not send search terms to Edamam.</p>
-      <p>When online food search is available in your installed build and you choose to use it, the food-search words you enter are sent over the internet to perform the lookup. Edamam and the service carrying out the search can receive the query and technical request information. Your full saved food diary, workout log, Apple Health records and personal photos are not part of these search requests. Review the <a href="https://www.edamam.com/privacy/">Edamam Privacy Policy</a> for its handling of information and privacy choices.</p>
-      <p>Saved food logs remain on your device. Online food search is optional and can be unavailable in some app versions. Manual food logging and already saved local foods do not need an Edamam request.</p>
+      <p>Food database search is optional. In builds with online search, selecting Search sends your typed food-search words to perform the lookup. Earlier Local builds search only already saved foods and do not send search terms to Edamam. Manual food logging and previously saved foods continue to work offline.</p>
+      <p>Search requests pass through a dedicated SpiceStrong endpoint hosted by Netlify, which forwards the typed query to Edamam. The request does not include your Local profile, saved food diary, workout log, Apple Health records, personal photos or a SpiceStrong account identifier. The endpoint does not intentionally log query bodies or maintain a food-result cache. Netlify receives connection information, including IP address, request time and route, and can retain technical request logs under its hosting practices. Edamam receives the food query and the server connection information. Review the <a href="https://www.edamam.com/privacy/">Edamam Privacy Policy</a> and <a href="https://www.netlify.com/privacy/">Netlify Privacy Statement</a> for their handling of information.</p>
+      <p>When you add a selected database food, its name, identifier, portion and permitted nutrition values are saved in your on-device food log. Your saved diary is not uploaded by this lookup service. Online search needs an internet connection and can be unavailable in some versions or when a provider limit is reached; saved entries remain available locally.</p>
       <h3>YouTube and other references</h3>
       <p>Local can automatically load YouTube-hosted thumbnail images while workout and video-reference screens are visible, before you press Play. This includes video cards and category artwork. These image requests contact Google's image servers and can include your IP address, request time and requested image path. Loading these images requires an internet connection.</p>
       <p>Choosing a video opens the external YouTube app or your browser. The current Local app does not load YouTube pages in an in-app video viewer. Bundled exercise demos remain available inside Local without a YouTube connection. Earlier test versions may use an in-app viewer, so the external-service information below also applies to those requests.</p>

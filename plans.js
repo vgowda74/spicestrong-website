@@ -77,7 +77,7 @@ const section = document.createElement('section');
 section.id = 'plans';
 section.className = 'edition-section';
 section.setAttribute('aria-labelledby', 'plans-heading');
-section.innerHTML = `<div class="container"><div class="edition-heading"><span class="edition-kicker">CHOOSE YOUR SPICESTRONG</span><h2 id="plans-heading">One routine.<br><span class="gradient-text">Three ways to make it yours.</span></h2><p>Stay local, pay once for the essentials, or add the AI tools. Explore what fits you.</p></div><div class="edition-grid"></div><p class="edition-disclaimer">US pricing shown; availability and final regional prices are confirmed in the app stores. Local is separately available on the App Store, with a one-time Lifetime Access in-app purchase. Google Play availability is coming soon for Local. Pro subscriptions renew automatically unless cancelled. AI results are estimates, and usage limits may apply.</p></div>`;
+section.innerHTML = `<div class="container"><div class="edition-heading"><span class="edition-kicker">CHOOSE YOUR SPICESTRONG</span><h2 id="plans-heading">One routine.<br><span class="gradient-text">Three ways to make it yours.</span></h2><p>Stay local, pay once for the essentials, or add the AI tools. Explore what fits you.</p></div><div class="edition-grid"></div><p class="edition-disclaimer">US pricing shown; availability and final regional prices are confirmed in the app stores. Local is a separate one-time Lifetime Access in-app purchase. Pro subscriptions renew automatically unless cancelled. AI results are estimates, and usage limits may apply.</p></div>`;
 const grid = section.querySelector('.edition-grid');
 for (const edition of editions) {
   const article = document.createElement('article');

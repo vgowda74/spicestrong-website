@@ -1,10 +1,10 @@
 // Feature content follows the app membership comparison. Store checkout remains
-// the authority for regional pricing and availability; Local has no listing yet.
+// the authority for regional pricing and availability. Local is available on iOS.
 const editions = [
   {
     id: 'local', name: 'SpiceStrong Local', eyebrow: 'Your phone. Your pace.',
-    description: 'An offline-first toolkit for training, cooking and tracking. No account or AI required.',
-    price: '$19.99', cadence: 'one-time purchase', note: 'A separate app. No recurring subscription.',
+    description: 'An offline-first toolkit for training, cooking and tracking, with one-time lifetime access.',
+    price: '$19.99', cadence: 'one-time purchase', note: 'Free to download; one-time Lifetime Access unlock. No recurring subscription.',
     features: [
       ['Train your way', 'Workout packages + custom workouts', 'Choose a plan or create a workout using your saved Home, Gym or Body weight setup.'],
       ['Train your way', '588 exercise demonstrations', 'Bundled exercise videos stay available offline.'],
@@ -21,7 +21,7 @@ const editions = [
       ['See your progress', 'Optional health connection', 'View supported readings from your platform health service, subject to device support and permission.'],
       ['Made for offline', 'On-device storage', 'Your Local records stay on your device; the Watch exchanges workout data through the phone.'],
       ['Made for offline', 'Refresh only what changed', 'Optional internet-based recipe and workout-library updates download new or changed content.'],
-      ['Made for offline', 'No AI tools or cloud account', 'Everyday use works offline after the content you need is installed. Initial recipe downloads and optional refreshes need internet.'],
+      ['Made for offline', 'Offline everyday use', 'Everyday use works offline after the content you need is installed. Initial recipe downloads and optional refreshes need internet.'],
     ],
   },
   {
@@ -77,13 +77,13 @@ const section = document.createElement('section');
 section.id = 'plans';
 section.className = 'edition-section';
 section.setAttribute('aria-labelledby', 'plans-heading');
-section.innerHTML = `<div class="container"><div class="edition-heading"><span class="edition-kicker">CHOOSE YOUR SPICESTRONG</span><h2 id="plans-heading">One routine.<br><span class="gradient-text">Three ways to make it yours.</span></h2><p>Stay local, pay once for the essentials, or add the AI tools. Explore what fits you.</p></div><div class="edition-grid"></div><p class="edition-disclaimer">Planned US pricing shown. New editions and features are being prepared for release; availability and final regional prices are confirmed in the app stores. Local is a separate purchase. Pro subscriptions renew automatically unless cancelled. AI results are estimates, and usage limits may apply.</p></div>`;
+section.innerHTML = `<div class="container"><div class="edition-heading"><span class="edition-kicker">CHOOSE YOUR SPICESTRONG</span><h2 id="plans-heading">One routine.<br><span class="gradient-text">Three ways to make it yours.</span></h2><p>Stay local, pay once for the essentials, or add the AI tools. Explore what fits you.</p></div><div class="edition-grid"></div><p class="edition-disclaimer">US pricing shown; availability and final regional prices are confirmed in the app stores. Local is separately available on the App Store, with a one-time Lifetime Access in-app purchase. Google Play availability is coming soon for Local. Pro subscriptions renew automatically unless cancelled. AI results are estimates, and usage limits may apply.</p></div>`;
 const grid = section.querySelector('.edition-grid');
 for (const edition of editions) {
   const article = document.createElement('article');
   article.className = `edition-card edition-${edition.id}`;
   article.setAttribute('aria-labelledby', `${edition.id}-heading`);
-  article.innerHTML = `<header class="edition-card-head"><span class="edition-tag">${edition.eyebrow}</span><h3 id="${edition.id}-heading">${edition.name}</h3><p>${edition.description}</p><div class="edition-price">${edition.price}<span>${edition.cadence}</span></div><div class="edition-annual">${edition.annual || 'Pay once. Keep your routine.'}</div><p class="edition-price-note">${edition.note}</p></header><div class="edition-scroll-toolbar"><span>Explore the features <span aria-hidden="true">↓</span></span><button type="button" class="edition-motion" aria-pressed="false">Play scrolling</button></div><div class="edition-feature-scroll" tabindex="0" role="region" aria-label="${edition.name} features"><ul class="edition-feature-list"></ul></div><footer class="edition-card-footer">${edition.id === 'local' ? '<span class="edition-store-status">Store listings coming soon</span><button class="edition-store" type="button" disabled>App Store <span>Coming soon</span></button><button class="edition-store" type="button" disabled>Google Play <span>Coming soon</span></button>' : '<span class="edition-store-status">Available in the SpiceStrong app</span><a class="edition-store" href="https://apps.apple.com/us/app/spicestrong/id6760333811">Download on the App Store <span aria-hidden="true">↗</span></a><a class="edition-store" href="https://play.google.com/store/apps/details?id=com.spicestrong.app">Get it on Google Play <span aria-hidden="true">↗</span></a>'}</footer>`;
+  article.innerHTML = `<header class="edition-card-head"><span class="edition-tag">${edition.eyebrow}</span><h3 id="${edition.id}-heading">${edition.name}</h3><p>${edition.description}</p><div class="edition-price">${edition.price}<span>${edition.cadence}</span></div><div class="edition-annual">${edition.annual || 'Pay once. Keep your routine.'}</div><p class="edition-price-note">${edition.note}</p></header><details class="edition-features"><summary>Included features</summary><div class="edition-feature-content"><ul class="edition-feature-list"></ul></div></details><footer class="edition-card-footer">${edition.id === 'local' ? '<span class="edition-store-status">Available on the App Store</span><a class="edition-store" href="https://apps.apple.com/us/app/spicestrong-local/id6852047064">Download on the App Store <span aria-hidden="true">→</span></a><button class="edition-store" type="button" disabled>Google Play <span>Coming soon</span></button>' : '<span class="edition-store-status">Available in the SpiceStrong app</span><a class="edition-store" href="https://apps.apple.com/us/app/spicestrong/id6760333811">Download on the App Store <span aria-hidden="true">↗</span></a><a class="edition-store" href="https://play.google.com/store/apps/details?id=com.spicestrong.app">Get it on Google Play <span aria-hidden="true">↗</span></a>'}</footer>`;
   const list = article.querySelector('ul');
   let group;
   for (const [category, title, detail] of edition.features) {
@@ -99,32 +99,7 @@ for (const edition of editions) {
     copy.append(heading, text); row.append(icon, copy); li.append(row); list.append(li);
   }
   grid.append(article);
-  const viewport = article.querySelector('.edition-feature-scroll');
-  const button = article.querySelector('.edition-motion');
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let playing = false, hovered = false, onScreen = false, previous = 0, endPause = 0;
-  const setPlaying = value => { playing = value; button.textContent = value ? 'Pause scrolling' : 'Play scrolling'; button.setAttribute('aria-pressed', String(value)); previous = 0; };
-  button.addEventListener('click', () => setPlaying(!playing));
-  viewport.addEventListener('pointerenter', () => { hovered = true; });
-  viewport.addEventListener('pointerleave', () => { hovered = false; });
-  for (const event of ['pointerdown', 'wheel', 'keydown', 'focusin']) viewport.addEventListener(event, () => setPlaying(false), { passive: true });
-  reduce.addEventListener('change', () => { if (reduce.matches) setPlaying(false); });
-  if ('IntersectionObserver' in window) new IntersectionObserver(entries => { onScreen = entries[0].isIntersecting; }).observe(viewport);
-  else onScreen = true;
-  // Motion is opt-in, never captures keyboard/touch scrolling, and pauses when
-  // off-screen or hidden. Reduced-motion users receive a static scroll region.
-  function frame(now) {
-    if (playing && !reduce.matches && onScreen && !document.hidden && !hovered) {
-      if (previous) viewport.scrollTop += Math.min(now - previous, 50) * 0.018;
-      if (viewport.scrollTop + viewport.clientHeight >= viewport.scrollHeight - 1) {
-        endPause ||= now;
-        if (now - endPause > 1800) { viewport.scrollTop = 0; endPause = 0; }
-      } else endPause = 0;
-      previous = now;
-    } else previous = 0;
-    requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
+
 }
 // Insert before the existing feature tour while preserving all other sections.
 const tour = document.getElementById('download');
